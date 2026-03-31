@@ -25,7 +25,7 @@ flowchart TD
     A --> G["卷六\n操作、研究与索引"]
     B --> B1["00 / 01 / 02"]
     C --> C1["03 / 04 / 05 / 06 / 07 / 08 / 16 / 17 / 18 / 19"]
-    D --> D1["09 / 10 / 11 / 20 / 22 / 23 / 24 / 25 / 26 / 27 / 28 / 30 / 31 / 32"]
+    D --> D1["09 / 10 / 11 / 20 / 22 / 23 / 24 / 25 / 26 / 27 / 28 / 30 / 31 / 32 / 44 / 45"]
     E --> E1["21 / 29 / 33 / 34 / 35 / 36 / 37 / 38"]
     F --> F1["15 / 39 / 40 / 41 / 42 / 43"]
     G --> G1["12 / 13 / 14"]
@@ -84,11 +84,15 @@ flowchart TD
 12. [30. Assistant、Voice 与 Runtime Modes](./30-assistant-voice-and-runtime-modes.md)
 13. [31. Buddy、Git 状态与 Workflow Observability](./31-buddy-git-and-workflow-observability.md)
 14. [32. Harness 与 Eval Runtime](./32-harness-and-eval-runtime.md)
+15. [44. Provider 能力限制审计](./44-provider-capability-restrictions-audit.md)
+16. [45. Telemetry、Analytics 与上报规则审计](./45-telemetry-and-reporting-rules-audit.md)
 
 这一卷最关键的三篇：
 - [11. 子代理与任务系统](./11-agents-and-tasks.md)
 - [20. Coordinator、Swarm 与 Teammate 协作](./20-coordinator-swarm-and-teammate-collaboration.md)
 - [22. CLI Structured IO、Control Protocol 与 Transports](./22-cli-structured-io-and-transports.md)
+- [44. Provider 能力限制审计](./44-provider-capability-restrictions-audit.md)
+- [45. Telemetry、Analytics 与上报规则审计](./45-telemetry-and-reporting-rules-audit.md)
 
 ## 卷四：记忆与上下文
 
@@ -148,6 +152,8 @@ flowchart TD
 | 研究 fork、background、isolation 这些 agent 运行机制 | [39](./39-forking-subagents-and-context-economics.md)、[40](./40-agent-runtime-lifecycle-background-and-resume.md)、[41](./41-agent-isolation-worktree-remote-and-cwd-overrides.md) |
 | 研究 agent 是如何被装配成“当前可用集合”的 | [42](./42-agent-definition-loading-and-availability.md) |
 | 研究 Anthropic 的组织化多 agent 模型 | [43](./43-agent-organization-theory-and-anthropic-work-model.md) |
+| 审计 provider 限制而不是读散落的条件分支 | [44. Provider 能力限制审计](./44-provider-capability-restrictions-audit.md) |
+| 审计 telemetry 和具体上报规则 | [45. Telemetry、Analytics 与上报规则审计](./45-telemetry-and-reporting-rules-audit.md) |
 
 ## 写作约定
 

@@ -117,3 +117,4 @@ flowchart TD
 - [25. Hooks 与 Runtime Extensibility](./25-hooks-and-runtime-extensibility.md)
 - [30. Assistant、Voice 与 Runtime Modes](./30-assistant-voice-and-runtime-modes.md)
 - [32. Harness 与 Eval Runtime](./32-harness-and-eval-runtime.md)
+- [45. Telemetry、Analytics 与上报规则审计](./45-telemetry-and-reporting-rules-audit.md)

@@ -58,6 +58,13 @@ flowchart TD
 
 更完整的分卷目录见 [docs/README.md](./docs/README.md)。
 
+## 重点审计专题
+
+如果你关心 Claude Code 对不同接入面的限制，以及它具体会上报什么，这两个专题可以直接进入：
+
+- [44. Provider 能力限制审计](./docs/44-provider-capability-restrictions-audit.md)
+- [45. Telemetry、Analytics 与上报规则审计](./docs/45-telemetry-and-reporting-rules-audit.md)
+
 ## 推荐阅读顺序
 
 ### 新研究者
@@ -98,6 +105,8 @@ flowchart TD
 | agent 隔离到底隔离了什么 | [41](./docs/41-agent-isolation-worktree-remote-and-cwd-overrides.md) | [28](./docs/28-direct-connect-server-and-upstream-proxy.md) |
 | Claude Code 如何被外部宿主接管 | [22](./docs/22-cli-structured-io-and-transports.md) | [32](./docs/32-harness-and-eval-runtime.md) |
 | 为什么源码里的功能不一定可见 | [24](./docs/24-growthbook-analytics-and-feature-control.md) | [18](./docs/18-settings-policy-and-managed-config.md) |
+| Claude Code 对不同 provider 有哪些明确限制 | [44](./docs/44-provider-capability-restrictions-audit.md) | [23](./docs/23-api-client-auth-and-provider-routing.md) |
+| Claude Code 具体会上报什么 | [45](./docs/45-telemetry-and-reporting-rules-audit.md) | [24](./docs/24-growthbook-analytics-and-feature-control.md) |
 
 ## 从源码入口验证
 
@@ -156,6 +165,8 @@ flowchart TD
 - [30. Assistant、Voice 与 Runtime Modes](./docs/30-assistant-voice-and-runtime-modes.md)
 - [31. Buddy、Git 状态与 Workflow Observability](./docs/31-buddy-git-and-workflow-observability.md)
 - [32. Harness 与 Eval Runtime](./docs/32-harness-and-eval-runtime.md)
+- [44. Provider 能力限制审计](./docs/44-provider-capability-restrictions-audit.md)
+- [45. Telemetry、Analytics 与上报规则审计](./docs/45-telemetry-and-reporting-rules-audit.md)
 
 ### 卷四：记忆与上下文
 

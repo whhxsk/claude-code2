@@ -116,3 +116,4 @@ Claude Code 在这一层体现出的思路是：
 - [17. 系统提示词与模型决策](./17-system-prompt-and-model-resolution.md)
 - [24. GrowthBook、Analytics 与 Feature Control](./24-growthbook-analytics-and-feature-control.md)
 - [28. Direct Connect、Server 与 Upstream Proxy](./28-direct-connect-server-and-upstream-proxy.md)
+- [44. Provider 能力限制审计](./44-provider-capability-restrictions-audit.md)
