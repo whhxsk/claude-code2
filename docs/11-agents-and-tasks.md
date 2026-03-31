@@ -151,5 +151,9 @@ Anthropic 在这里展示的不是“多开几个 worker”，而是把 agent �
 ## 延伸阅读
 
 - [20-coordinator-swarm-and-teammate-collaboration.md](./20-coordinator-swarm-and-teammate-collaboration.md)
+- [39. Forking、子代理与上下文经济学](./39-forking-subagents-and-context-economics.md)
+- [40. Agent 运行时生命周期：Background 与 Resume](./40-agent-runtime-lifecycle-background-and-resume.md)
+- [41. Agent 隔离：Worktree、Remote 与 CWD Override](./41-agent-isolation-worktree-remote-and-cwd-overrides.md)
+- [42. Agent Definition 加载与可用性](./42-agent-definition-loading-and-availability.md)
 - [25. Hooks 与 Runtime Extensibility](./25-hooks-and-runtime-extensibility.md)
 - [29. Team Memory Sync 与 Shared Repo Memory](./29-team-memory-sync-and-shared-repo-memory.md)

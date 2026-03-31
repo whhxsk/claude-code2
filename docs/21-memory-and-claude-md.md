@@ -173,3 +173,4 @@ Claude Code 的记忆系统体现出的不是“给模型一个 memory 字段”
 - [35. CLAUDE.md 加载算法与指令装配](./35-claude-md-loading-and-instruction-assembly.md)
 - [36. Memory Taxonomy 与 Drift 防护](./36-memory-taxonomy-and-drift-prevention.md)
 - [37. Agent Memory Snapshot 与 Sync Protocol](./37-agent-memory-snapshot-and-sync-protocol.md)
+- [42. Agent Definition 加载与可用性](./42-agent-definition-loading-and-availability.md)

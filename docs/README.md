@@ -1,58 +1,52 @@
 # Claude Code 文档地图
 
-如果你刚进入仓库，先看根目录的 [README.md](../README.md)。根 README 负责建立整体方向；这里负责把整套文档展开成一张有层级的知识地图。
+如果你刚进入仓库，请先看根目录的 [README.md](../README.md)。根 README 负责回答“这套文档整体在讲什么”；这里负责把全书按分卷展开。
 
 ## 这张地图怎么读
 
-这套文档不是按“文件平铺列表”来设计的，而是按五个递进层次组织主体，再接四组第三阶段专题：
+当前文档已经不再适合按“阶段追加”来理解。更稳妥的阅读方式是把它当成一本围绕 Claude Code 源码展开的研究书：
 
-1. 先理解 Claude Code 是什么。
-2. 再理解 Claude Code 如何运行。
-3. 再理解它如何扩展、远程接入和组织协作。
-4. 再进入 Anthropic 的热点研究问题。
-5. 最后再看 CLI 操作与源码研究手册。
-6. 如果你想继续扫清剩余缺口，再进入第三阶段专题簇。
-7. 如果你关心内部宿主和评测控制，再看 Harness 专题。
-8. 如果你想深挖记忆与上下文算法，再进入第五阶段专题簇。
+- 先认识系统
+- 再理解运行机制
+- 再看扩展、远程与协作
+- 再进入记忆与上下文
+- 再进入 Anthropic 的 agent 研究
+- 最后用操作手册、研究手册和术语表收尾
 
-## Mermaid 图：文档结构图
+## Mermaid 图：分卷结构图
 
 ```mermaid
 flowchart TD
-    A["根 README\n仓库主入口"] --> B["第一层\n先理解 Claude Code 是什么"]
-    A --> C["第二层\nClaude Code 如何运行"]
-    A --> D["第三层\nClaude Code 如何扩展与协作"]
-    A --> E["第四层\nAnthropic 在做什么"]
-    A --> F["第五层\n如何使用与继续研究"]
-    A --> G["第三阶段专题簇"]
-    A --> H["Harness / Eval Runtime"]
-    A --> I["第五阶段\n记忆与上下文算法深挖"]
+    A["README\n书籍首页"] --> B["卷一\n认识 Claude Code"]
+    A --> C["卷二\nClaude Code 如何运行"]
+    A --> D["卷三\n扩展、远程与协作"]
+    A --> E["卷四\n记忆与上下文"]
+    A --> F["卷五\nAnthropic Agent 设计研究"]
+    A --> G["卷六\n操作、研究与索引"]
     B --> B1["00 / 01 / 02"]
-    C --> C1["03 / 04 / 05 / 06 / 07 / 08"]
-    D --> D1["09 / 10 / 11"]
-    E --> E1["15 / 16 / 17 / 18 / 19 / 20 / 21"]
-    F --> F1["12 / 13 / 14"]
-    G --> G1["22 / 23 / 24 / 25 / 26 / 27 / 28 / 29 / 30 / 31"]
-    H --> H1["32"]
-    I --> I1["33 / 34 / 35 / 36 / 37 / 38"]
+    C --> C1["03 / 04 / 05 / 06 / 07 / 08 / 16 / 17 / 18 / 19"]
+    D --> D1["09 / 10 / 11 / 20 / 22 / 23 / 24 / 25 / 26 / 27 / 28 / 30 / 31 / 32"]
+    E --> E1["21 / 29 / 33 / 34 / 35 / 36 / 37 / 38"]
+    F --> F1["15 / 39 / 40 / 41 / 42 / 43"]
+    G --> G1["12 / 13 / 14"]
 ```
 
-## 第一层：先理解 Claude Code 是什么
+## 卷一：认识 Claude Code
 
-这一层回答的不是实现细节，而是“我面对的到底是什么系统”。
+这一卷回答“Claude Code 到底是什么系统”。
 
 推荐顺序：
 1. [00. 快照与边界](./00-snapshot-and-scope.md)
 2. [01. 项目总览](./01-project-overview.md)
 3. [02. 目录导览与阅读顺序](./02-repo-map-and-reading-order.md)
 
-这一层最关键的两篇：
+先读这两篇最稳妥：
 - [01. 项目总览](./01-project-overview.md)
 - [02. 目录导览与阅读顺序](./02-repo-map-and-reading-order.md)
 
-## 第二层：Claude Code 如何运行
+## 卷二：Claude Code 如何运行
 
-这一层是整套文档的主干，回答启动、命令、工具、UI、上下文、权限这些核心机制。
+这一卷是整套文档的主干，解释启动、命令、工具、UI、上下文、权限、恢复和提示词装配。
 
 推荐顺序：
 1. [03. 启动与主循环](./03-startup-and-main-loop.md)
@@ -61,104 +55,85 @@ flowchart TD
 4. [06. UI、状态与 REPL](./06-ui-state-and-repl.md)
 5. [07. QueryEngine 与上下文](./07-query-engine-and-context.md)
 6. [08. 权限与安全控制](./08-permissions-and-safety.md)
+7. [16. 会话持久化与恢复机制](./16-session-persistence-and-recovery.md)
+8. [17. 系统提示词与模型决策](./17-system-prompt-and-model-resolution.md)
+9. [18. Settings、Policy 与托管配置](./18-settings-policy-and-managed-config.md)
+10. [19. 上下文压缩与历史治理](./19-context-compression-and-history-management.md)
 
-这一层最关键的三篇：
+这一卷最关键的三篇：
 - [03. 启动与主循环](./03-startup-and-main-loop.md)
 - [05. 工具系统](./05-tool-system.md)
 - [07. QueryEngine 与上下文](./07-query-engine-and-context.md)
 
-## 第三层：Claude Code 如何扩展与协作
+## 卷三：扩展、远程与协作
 
-这一层回答系统如何接入外部能力、远程会话和子代理协作。
+这一卷解释 Claude Code 如何接入外部能力、远程环境和多人式协作。
 
 推荐顺序：
 1. [09. 扩展体系：Plugins、Skills、MCP、LSP](./09-extensions-plugins-skills-mcp-lsp.md)
 2. [10. Bridge、Remote 与 IDE 集成](./10-bridge-remote-and-ide.md)
 3. [11. 子代理与任务系统](./11-agents-and-tasks.md)
+4. [20. Coordinator、Swarm 与 Teammate 协作](./20-coordinator-swarm-and-teammate-collaboration.md)
+5. [22. CLI Structured IO、Control Protocol 与 Transports](./22-cli-structured-io-and-transports.md)
+6. [23. API Client、鉴权与 Provider 路由](./23-api-client-auth-and-provider-routing.md)
+7. [24. GrowthBook、Analytics 与 Feature Control](./24-growthbook-analytics-and-feature-control.md)
+8. [25. Hooks 与 Runtime Extensibility](./25-hooks-and-runtime-extensibility.md)
+9. [26. Keybindings 与 Vim 输入状态机](./26-keybindings-and-vim-input-state-machine.md)
+10. [27. Output Styles 与 Response Shaping](./27-output-styles-and-response-shaping.md)
+11. [28. Direct Connect、Server 与 Upstream Proxy](./28-direct-connect-server-and-upstream-proxy.md)
+12. [30. Assistant、Voice 与 Runtime Modes](./30-assistant-voice-and-runtime-modes.md)
+13. [31. Buddy、Git 状态与 Workflow Observability](./31-buddy-git-and-workflow-observability.md)
+14. [32. Harness 与 Eval Runtime](./32-harness-and-eval-runtime.md)
 
-这一层最关键的两篇：
-- [09. 扩展体系：Plugins、Skills、MCP、LSP](./09-extensions-plugins-skills-mcp-lsp.md)
+这一卷最关键的三篇：
 - [11. 子代理与任务系统](./11-agents-and-tasks.md)
+- [20. Coordinator、Swarm 与 Teammate 协作](./20-coordinator-swarm-and-teammate-collaboration.md)
+- [22. CLI Structured IO、Control Protocol 与 Transports](./22-cli-structured-io-and-transports.md)
 
-## 第四层：Anthropic 在做什么
+## 卷四：记忆与上下文
 
-这一层面向热点研究问题，重点不是“哪个文件在哪”，而是“Anthropic 为什么这样设计”。
+这一卷专门研究 Claude Code 如何处理长期会话、记忆写入、文件视图与上下文压缩。
+
+推荐顺序：
+1. [21. 记忆系统：CLAUDE.md、Session Memory 与 Agent Memory](./21-memory-and-claude-md.md)
+2. [29. Team Memory Sync 与 Shared Repo Memory](./29-team-memory-sync-and-shared-repo-memory.md)
+3. [33. Session Memory 调度与并发控制](./33-session-memory-scheduling-and-concurrency.md)
+4. [34. History Snip、Replay 与 Projected View](./34-history-snip-and-replay-projection.md)
+5. [35. CLAUDE.md 加载算法与指令装配](./35-claude-md-loading-and-instruction-assembly.md)
+6. [36. Memory Taxonomy 与 Drift 防护](./36-memory-taxonomy-and-drift-prevention.md)
+7. [37. Agent Memory Snapshot 与 Sync Protocol](./37-agent-memory-snapshot-and-sync-protocol.md)
+8. [38. ReadFileState、Context Cache 与 Partial View 机制](./38-read-file-state-and-context-cache-mechanics.md)
+
+这一卷最关键的三篇：
+- [21. 记忆系统：CLAUDE.md、Session Memory 与 Agent Memory](./21-memory-and-claude-md.md)
+- [33. Session Memory 调度与并发控制](./33-session-memory-scheduling-and-concurrency.md)
+- [35. CLAUDE.md 加载算法与指令装配](./35-claude-md-loading-and-instruction-assembly.md)
+
+## 卷五：Anthropic Agent 设计研究
+
+这一卷不是再讲“怎么调用 agent”，而是专门研究 Anthropic 如何把 agent 做成一种可治理的工程组织系统。
 
 推荐顺序：
 1. [15. Agent 设计理念研究](./15-agent-philosophy-and-anthropic-design.md)
-2. [17. 系统提示词与模型决策](./17-system-prompt-and-model-resolution.md)
-3. [19. 上下文压缩与历史治理](./19-context-compression-and-history-management.md)
-4. [21. 记忆系统：CLAUDE.md、Session Memory 与 Agent Memory](./21-memory-and-claude-md.md)
-5. [20. Coordinator、Swarm 与 Teammate 协作](./20-coordinator-swarm-and-teammate-collaboration.md)
-6. [16. 会话持久化与恢复机制](./16-session-persistence-and-recovery.md)
-7. [18. Settings、Policy 与托管配置](./18-settings-policy-and-managed-config.md)
+2. [39. Forking、子代理与上下文经济学](./39-forking-subagents-and-context-economics.md)
+3. [40. Agent 运行时生命周期：Background 与 Resume](./40-agent-runtime-lifecycle-background-and-resume.md)
+4. [41. Agent 隔离：Worktree、Remote 与 CWD Override](./41-agent-isolation-worktree-remote-and-cwd-overrides.md)
+5. [42. Agent Definition 加载与可用性](./42-agent-definition-loading-and-availability.md)
+6. [43. Agent 组织学与 Anthropic 的工作模型](./43-agent-organization-theory-and-anthropic-work-model.md)
 
-这一层最关键的三篇：
+这一卷最关键的三篇：
 - [15. Agent 设计理念研究](./15-agent-philosophy-and-anthropic-design.md)
-- [17. 系统提示词与模型决策](./17-system-prompt-and-model-resolution.md)
-- [21. 记忆系统：CLAUDE.md、Session Memory 与 Agent Memory](./21-memory-and-claude-md.md)
+- [39. Forking、子代理与上下文经济学](./39-forking-subagents-and-context-economics.md)
+- [43. Agent 组织学与 Anthropic 的工作模型](./43-agent-organization-theory-and-anthropic-work-model.md)
 
-## 第五层：如何使用与继续研究
+## 卷六：操作、研究与索引
 
-这一层是辅助层，分别服务“如何操作”和“如何继续验证源码”。
+这一卷负责收口：如何实际操作、如何继续追源码、术语怎么统一。
 
 推荐顺序：
 1. [12. CLI 操作手册](./12-cli-operations.md)
 2. [13. 源码研究操作手册](./13-source-research-playbook.md)
 3. [14. 术语表](./14-glossary.md)
-
-这一层最关键的两篇：
-- [12. CLI 操作手册](./12-cli-operations.md)
-- [13. 源码研究操作手册](./13-source-research-playbook.md)
-
-## 第三阶段专题簇：补齐剩余高价值缺口
-
-这一组不是新的主线起点，而是在你已经读过主体后，继续把“运行协议、灰度控制、输入系统、团队记忆、特殊运行形态”这些仍然重要但此前缺失的部分补齐。
-
-### 运行协议与接入面
-
-- [22. CLI Structured IO、Control Protocol 与 Transports](./22-cli-structured-io-and-transports.md)
-- [23. API Client、鉴权与 Provider 路由](./23-api-client-auth-and-provider-routing.md)
-- [28. Direct Connect、Server 与 Upstream Proxy](./28-direct-connect-server-and-upstream-proxy.md)
-
-### 控制、扩展与灰度治理
-
-- [24. GrowthBook、Analytics 与 Feature Control](./24-growthbook-analytics-and-feature-control.md)
-- [25. Hooks 与 Runtime Extensibility](./25-hooks-and-runtime-extensibility.md)
-- [27. Output Styles 与 Response Shaping](./27-output-styles-and-response-shaping.md)
-
-### 交互输入与运行形态
-
-- [26. Keybindings 与 Vim 输入状态机](./26-keybindings-and-vim-input-state-machine.md)
-- [30. Assistant、Voice 与 Runtime Modes](./30-assistant-voice-and-runtime-modes.md)
-- [31. Buddy、Git 状态与 Workflow Observability](./31-buddy-git-and-workflow-observability.md)
-
-### 协作型长期记忆
-
-- [29. Team Memory Sync 与 Shared Repo Memory](./29-team-memory-sync-and-shared-repo-memory.md)
-
-### 内部运行与评测控制
-
-- [32. Harness 与 Eval Runtime](./32-harness-and-eval-runtime.md)
-
-## 第五阶段专题簇：记忆与上下文算法深挖
-
-这一组不是再补目录覆盖，而是专门深挖长会话治理里的算法、状态机和不变量。
-
-### Session Memory 与历史裁剪
-
-- [33. Session Memory 调度与并发控制](./33-session-memory-scheduling-and-concurrency.md)
-- [34. History Snip、Replay 与 Projected View](./34-history-snip-and-replay-projection.md)
-
-### 指令装配与文件视图
-
-- [35. CLAUDE.md 加载算法与指令装配](./35-claude-md-loading-and-instruction-assembly.md)
-- [38. ReadFileState、Context Cache 与 Partial View 机制](./38-read-file-state-and-context-cache-mechanics.md)
-
-### 记忆策略与同步协议
-
-- [36. Memory Taxonomy 与 Drift 防护](./36-memory-taxonomy-and-drift-prevention.md)
-- [37. Agent Memory Snapshot 与 Sync Protocol](./37-agent-memory-snapshot-and-sync-protocol.md)
 
 ## 按目标直接进入
 
@@ -167,17 +142,16 @@ flowchart TD
 | 快速知道 Claude Code 是什么 | [01. 项目总览](./01-project-overview.md) |
 | 从启动链路理解整体执行 | [03. 启动与主循环](./03-startup-and-main-loop.md) |
 | 研究工具调用为什么不是普通 function calling | [05. 工具系统](./05-tool-system.md) |
-| 研究上下文和长会话治理 | [07. QueryEngine 与上下文](./07-query-engine-and-context.md) |
-| 研究 Anthropic 的方法论 | [15. Agent 设计理念研究](./15-agent-philosophy-and-anthropic-design.md) |
-| 研究 prompt、记忆、压缩 | [17](./17-system-prompt-and-model-resolution.md)、[19](./19-context-compression-and-history-management.md)、[21](./21-memory-and-claude-md.md) |
-| 研究 Claude Code 的协议层和宿主控制 | [22](./22-cli-structured-io-and-transports.md)、[28](./28-direct-connect-server-and-upstream-proxy.md) |
-| 研究灰度、feature control 和 hooks | [24](./24-growthbook-analytics-and-feature-control.md)、[25](./25-hooks-and-runtime-extensibility.md) |
-| 研究 harness、评测环境和内部控制层 | [32](./32-harness-and-eval-runtime.md) |
-| 深挖记忆、上下文与文件视图算法 | [33](./33-session-memory-scheduling-and-concurrency.md)、[35](./35-claude-md-loading-and-instruction-assembly.md)、[38](./38-read-file-state-and-context-cache-mechanics.md) |
+| 研究 prompt、上下文和记忆 | [17](./17-system-prompt-and-model-resolution.md)、[21](./21-memory-and-claude-md.md) |
+| 研究长会话压缩与文件视图 | [33](./33-session-memory-scheduling-and-concurrency.md)、[34](./34-history-snip-and-replay-projection.md)、[38](./38-read-file-state-and-context-cache-mechanics.md) |
+| 研究 Anthropic 的 agent 方法论 | [15. Agent 设计理念研究](./15-agent-philosophy-and-anthropic-design.md) |
+| 研究 fork、background、isolation 这些 agent 运行机制 | [39](./39-forking-subagents-and-context-economics.md)、[40](./40-agent-runtime-lifecycle-background-and-resume.md)、[41](./41-agent-isolation-worktree-remote-and-cwd-overrides.md) |
+| 研究 agent 是如何被装配成“当前可用集合”的 | [42](./42-agent-definition-loading-and-availability.md) |
+| 研究 Anthropic 的组织化多 agent 模型 | [43](./43-agent-organization-theory-and-anthropic-work-model.md) |
 
 ## 写作约定
 
 - 结论优先来自源码可见事实。
 - 研究型章节会显式区分“源码事实”和“设计归纳”。
-- 文档中的 Mermaid 图是帮助理解结构与流程的图，不代表官方图纸。
-- 早期主干章节编号保持不变；后续专题以连续编号追加，层级主要体现在入口、目录和导读结构中。
+- Mermaid 图用于帮助理解流程、层级和协议，不代表官方图纸。
+- 章节编号保持连续，结构感主要通过根 README 和本文档的分卷导航体现。

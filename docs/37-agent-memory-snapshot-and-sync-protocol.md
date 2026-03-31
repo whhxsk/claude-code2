@@ -115,3 +115,4 @@ flowchart TD
 - [21. 记忆系统：CLAUDE.md、Session Memory 与 Agent Memory](./21-memory-and-claude-md.md)
 - [29. Team Memory Sync 与 Shared Repo Memory](./29-team-memory-sync-and-shared-repo-memory.md)
 - [36. Memory Taxonomy 与 Drift 防护](./36-memory-taxonomy-and-drift-prevention.md)
+- [42. Agent Definition 加载与可用性](./42-agent-definition-loading-and-availability.md)

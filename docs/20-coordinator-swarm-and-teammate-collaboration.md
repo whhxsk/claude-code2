@@ -158,3 +158,6 @@ Claude Code 在 swarm / coordinator 路径上，已经把多代理系统推进�
 - [15-agent-philosophy-and-anthropic-design.md](./15-agent-philosophy-and-anthropic-design.md)
 - [18-settings-policy-and-managed-config.md](./18-settings-policy-and-managed-config.md)
 - [21-memory-and-claude-md.md](./21-memory-and-claude-md.md)
+- [40. Agent 运行时生命周期：Background 与 Resume](./40-agent-runtime-lifecycle-background-and-resume.md)
+- [41. Agent 隔离：Worktree、Remote 与 CWD Override](./41-agent-isolation-worktree-remote-and-cwd-overrides.md)
+- [43. Agent 组织学与 Anthropic 的工作模型](./43-agent-organization-theory-and-anthropic-work-model.md)

@@ -149,3 +149,5 @@ flowchart TD
 - [08. 权限与安全控制](./08-permissions-and-safety.md)
 - [33. Session Memory 调度与并发控制](./33-session-memory-scheduling-and-concurrency.md)
 - [38. ReadFileState、Context Cache 与 Partial View 机制](./38-read-file-state-and-context-cache-mechanics.md)
+- [39. Forking、子代理与上下文经济学](./39-forking-subagents-and-context-economics.md)
+- [40. Agent 运行时生命周期：Background 与 Resume](./40-agent-runtime-lifecycle-background-and-resume.md)

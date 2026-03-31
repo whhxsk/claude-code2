@@ -217,3 +217,5 @@ Anthropic 在这里似乎把 agent 设计理解成“工作法编排”问题，
 - [19-context-compression-and-history-management.md](./19-context-compression-and-history-management.md)
 - [21-memory-and-claude-md.md](./21-memory-and-claude-md.md)
 - [20-coordinator-swarm-and-teammate-collaboration.md](./20-coordinator-swarm-and-teammate-collaboration.md)
+- [39. Forking、子代理与上下文经济学](./39-forking-subagents-and-context-economics.md)
+- [43. Agent 组织学与 Anthropic 的工作模型](./43-agent-organization-theory-and-anthropic-work-model.md)
