@@ -12,6 +12,7 @@
 4. 再进入 Anthropic 的热点研究问题。
 5. 最后再看 CLI 操作与源码研究手册。
 6. 如果你想继续扫清剩余缺口，再进入第三阶段专题簇。
+7. 如果你关心内部宿主和评测控制，再看 Harness 专题。
 
 ## Mermaid 图：文档结构图
 
@@ -23,12 +24,14 @@ flowchart TD
     A --> E["第四层\nAnthropic 在做什么"]
     A --> F["第五层\n如何使用与继续研究"]
     A --> G["第三阶段专题簇"]
+    A --> H["Harness / Eval Runtime"]
     B --> B1["00 / 01 / 02"]
     C --> C1["03 / 04 / 05 / 06 / 07 / 08"]
     D --> D1["09 / 10 / 11"]
     E --> E1["15 / 16 / 17 / 18 / 19 / 20 / 21"]
     F --> F1["12 / 13 / 14"]
     G --> G1["22 / 23 / 24 / 25 / 26 / 27 / 28 / 29 / 30 / 31"]
+    H --> H1["32"]
 ```
 
 ## 第一层：先理解 Claude Code 是什么
@@ -131,6 +134,10 @@ flowchart TD
 
 - [29. Team Memory Sync 与 Shared Repo Memory](./29-team-memory-sync-and-shared-repo-memory.md)
 
+### 内部运行与评测控制
+
+- [32. Harness 与 Eval Runtime](./32-harness-and-eval-runtime.md)
+
 ## 按目标直接进入
 
 | 如果你想… | 先读 |
@@ -143,6 +150,7 @@ flowchart TD
 | 研究 prompt、记忆、压缩 | [17](./17-system-prompt-and-model-resolution.md)、[19](./19-context-compression-and-history-management.md)、[21](./21-memory-and-claude-md.md) |
 | 研究 Claude Code 的协议层和宿主控制 | [22](./22-cli-structured-io-and-transports.md)、[28](./28-direct-connect-server-and-upstream-proxy.md) |
 | 研究灰度、feature control 和 hooks | [24](./24-growthbook-analytics-and-feature-control.md)、[25](./25-hooks-and-runtime-extensibility.md) |
+| 研究 harness、评测环境和内部控制层 | [32](./32-harness-and-eval-runtime.md) |
 
 ## 写作约定
 

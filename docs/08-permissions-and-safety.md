@@ -147,3 +147,4 @@ flowchart TD
 
 - [18-settings-policy-and-managed-config.md](./18-settings-policy-and-managed-config.md)
 - [20-coordinator-swarm-and-teammate-collaboration.md](./20-coordinator-swarm-and-teammate-collaboration.md)
+- [32. Harness 与 Eval Runtime](./32-harness-and-eval-runtime.md)

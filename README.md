@@ -90,6 +90,7 @@ flowchart TD
 - 团队记忆：[29. Team Memory Sync 与 Shared Repo Memory](./docs/29-team-memory-sync-and-shared-repo-memory.md)
 - 特殊运行形态：[30. Assistant、Voice 与 Runtime Modes](./docs/30-assistant-voice-and-runtime-modes.md)
 - 工作流观察层：[31. Buddy、Git 状态与 Workflow Observability](./docs/31-buddy-git-and-workflow-observability.md)
+- Harness / 评测运行层：[32. Harness 与 Eval Runtime](./docs/32-harness-and-eval-runtime.md)
 
 ### 路线四：回到源码验证
 
@@ -116,6 +117,7 @@ flowchart TD
 | Anthropic 如何做多 agent 协作 | [20. Coordinator、Swarm 与 Teammate 协作](./docs/20-coordinator-swarm-and-teammate-collaboration.md) | [11. 子代理与任务系统](./docs/11-agents-and-tasks.md) |
 | Claude Code 如何被外部宿主接管 | [22. CLI Structured IO、Control Protocol 与 Transports](./docs/22-cli-structured-io-and-transports.md) | [28. Direct Connect、Server 与 Upstream Proxy](./docs/28-direct-connect-server-and-upstream-proxy.md) |
 | 为什么源码里的功能不一定可见 | [24. GrowthBook、Analytics 与 Feature Control](./docs/24-growthbook-analytics-and-feature-control.md) | [18. Settings、Policy 与托管配置](./docs/18-settings-policy-and-managed-config.md) |
+| Harness 在源码里到底是什么 | [32. Harness 与 Eval Runtime](./docs/32-harness-and-eval-runtime.md) | [22. CLI Structured IO、Control Protocol 与 Transports](./docs/22-cli-structured-io-and-transports.md) |
 
 ## 继续进入文档地图
 

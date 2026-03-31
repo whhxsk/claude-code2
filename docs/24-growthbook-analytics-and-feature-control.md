@@ -116,3 +116,4 @@ flowchart TD
 - [18. Settings、Policy 与托管配置](./18-settings-policy-and-managed-config.md)
 - [25. Hooks 与 Runtime Extensibility](./25-hooks-and-runtime-extensibility.md)
 - [30. Assistant、Voice 与 Runtime Modes](./30-assistant-voice-and-runtime-modes.md)
+- [32. Harness 与 Eval Runtime](./32-harness-and-eval-runtime.md)

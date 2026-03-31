@@ -129,3 +129,4 @@ Claude Code 这层则额外承担：
 - [10. Bridge、Remote 与 IDE 集成](./10-bridge-remote-and-ide.md)
 - [23. API Client、鉴权与 Provider 路由](./23-api-client-auth-and-provider-routing.md)
 - [28. Direct Connect、Server 与 Upstream Proxy](./28-direct-connect-server-and-upstream-proxy.md)
+- [32. Harness 与 Eval Runtime](./32-harness-and-eval-runtime.md)
