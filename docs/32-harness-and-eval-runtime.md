@@ -147,3 +147,5 @@ flowchart TD
 - [24. GrowthBook、Analytics 与 Feature Control](./24-growthbook-analytics-and-feature-control.md)
 - [21. 记忆系统：CLAUDE.md、Session Memory 与 Agent Memory](./21-memory-and-claude-md.md)
 - [08. 权限与安全控制](./08-permissions-and-safety.md)
+- [33. Session Memory 调度与并发控制](./33-session-memory-scheduling-and-concurrency.md)
+- [38. ReadFileState、Context Cache 与 Partial View 机制](./38-read-file-state-and-context-cache-mechanics.md)

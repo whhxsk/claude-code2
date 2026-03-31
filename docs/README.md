@@ -13,6 +13,7 @@
 5. 最后再看 CLI 操作与源码研究手册。
 6. 如果你想继续扫清剩余缺口，再进入第三阶段专题簇。
 7. 如果你关心内部宿主和评测控制，再看 Harness 专题。
+8. 如果你想深挖记忆与上下文算法，再进入第五阶段专题簇。
 
 ## Mermaid 图：文档结构图
 
@@ -25,6 +26,7 @@ flowchart TD
     A --> F["第五层\n如何使用与继续研究"]
     A --> G["第三阶段专题簇"]
     A --> H["Harness / Eval Runtime"]
+    A --> I["第五阶段\n记忆与上下文算法深挖"]
     B --> B1["00 / 01 / 02"]
     C --> C1["03 / 04 / 05 / 06 / 07 / 08"]
     D --> D1["09 / 10 / 11"]
@@ -32,6 +34,7 @@ flowchart TD
     F --> F1["12 / 13 / 14"]
     G --> G1["22 / 23 / 24 / 25 / 26 / 27 / 28 / 29 / 30 / 31"]
     H --> H1["32"]
+    I --> I1["33 / 34 / 35 / 36 / 37 / 38"]
 ```
 
 ## 第一层：先理解 Claude Code 是什么
@@ -138,6 +141,25 @@ flowchart TD
 
 - [32. Harness 与 Eval Runtime](./32-harness-and-eval-runtime.md)
 
+## 第五阶段专题簇：记忆与上下文算法深挖
+
+这一组不是再补目录覆盖，而是专门深挖长会话治理里的算法、状态机和不变量。
+
+### Session Memory 与历史裁剪
+
+- [33. Session Memory 调度与并发控制](./33-session-memory-scheduling-and-concurrency.md)
+- [34. History Snip、Replay 与 Projected View](./34-history-snip-and-replay-projection.md)
+
+### 指令装配与文件视图
+
+- [35. CLAUDE.md 加载算法与指令装配](./35-claude-md-loading-and-instruction-assembly.md)
+- [38. ReadFileState、Context Cache 与 Partial View 机制](./38-read-file-state-and-context-cache-mechanics.md)
+
+### 记忆策略与同步协议
+
+- [36. Memory Taxonomy 与 Drift 防护](./36-memory-taxonomy-and-drift-prevention.md)
+- [37. Agent Memory Snapshot 与 Sync Protocol](./37-agent-memory-snapshot-and-sync-protocol.md)
+
 ## 按目标直接进入
 
 | 如果你想… | 先读 |
@@ -151,10 +173,11 @@ flowchart TD
 | 研究 Claude Code 的协议层和宿主控制 | [22](./22-cli-structured-io-and-transports.md)、[28](./28-direct-connect-server-and-upstream-proxy.md) |
 | 研究灰度、feature control 和 hooks | [24](./24-growthbook-analytics-and-feature-control.md)、[25](./25-hooks-and-runtime-extensibility.md) |
 | 研究 harness、评测环境和内部控制层 | [32](./32-harness-and-eval-runtime.md) |
+| 深挖记忆、上下文与文件视图算法 | [33](./33-session-memory-scheduling-and-concurrency.md)、[35](./35-claude-md-loading-and-instruction-assembly.md)、[38](./38-read-file-state-and-context-cache-mechanics.md) |
 
 ## 写作约定
 
 - 结论优先来自源码可见事实。
 - 研究型章节会显式区分“源码事实”和“设计归纳”。
 - 文档中的 Mermaid 图是帮助理解结构与流程的图，不代表官方图纸。
-- 章节编号 `00-21` 当前保持不变；层级主要体现在入口、目录和导读结构中。
+- 早期主干章节编号保持不变；后续专题以连续编号追加，层级主要体现在入口、目录和导读结构中。

@@ -207,3 +207,6 @@ QueryEngine 会持有工具列表、权限上下文、文件缓存和 AppState �
 - [17-system-prompt-and-model-resolution.md](./17-system-prompt-and-model-resolution.md)
 - [19-context-compression-and-history-management.md](./19-context-compression-and-history-management.md)
 - [21-memory-and-claude-md.md](./21-memory-and-claude-md.md)
+- [33. Session Memory 调度与并发控制](./33-session-memory-scheduling-and-concurrency.md)
+- [34. History Snip、Replay 与 Projected View](./34-history-snip-and-replay-projection.md)
+- [38. ReadFileState、Context Cache 与 Partial View 机制](./38-read-file-state-and-context-cache-mechanics.md)

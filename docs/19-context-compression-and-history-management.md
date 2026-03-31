@@ -160,3 +160,5 @@ Claude Code 的长会话管理依赖一套多层压缩系统：microcompact 清�
 - [15-agent-philosophy-and-anthropic-design.md](./15-agent-philosophy-and-anthropic-design.md)
 - [17-system-prompt-and-model-resolution.md](./17-system-prompt-and-model-resolution.md)
 - [21-memory-and-claude-md.md](./21-memory-and-claude-md.md)
+- [33. Session Memory 调度与并发控制](./33-session-memory-scheduling-and-concurrency.md)
+- [34. History Snip、Replay 与 Projected View](./34-history-snip-and-replay-projection.md)

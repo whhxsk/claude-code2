@@ -180,3 +180,4 @@ Claude Code 的推理入口不是“一个固定模型 + 一个固定 prompt”�
 - [21-memory-and-claude-md.md](./21-memory-and-claude-md.md)
 - [23. API Client、鉴权与 Provider 路由](./23-api-client-auth-and-provider-routing.md)
 - [27. Output Styles 与 Response Shaping](./27-output-styles-and-response-shaping.md)
+- [35. CLAUDE.md 加载算法与指令装配](./35-claude-md-loading-and-instruction-assembly.md)

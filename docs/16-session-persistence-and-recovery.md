@@ -116,3 +116,5 @@ Claude Code 的 resume 能力来自一套分层持久化设计：主 transcript 
 - [07-query-engine-and-context.md](./07-query-engine-and-context.md)
 - [10-bridge-remote-and-ide.md](./10-bridge-remote-and-ide.md)
 - [20-coordinator-swarm-and-teammate-collaboration.md](./20-coordinator-swarm-and-teammate-collaboration.md)
+- [33. Session Memory 调度与并发控制](./33-session-memory-scheduling-and-concurrency.md)
+- [34. History Snip、Replay 与 Projected View](./34-history-snip-and-replay-projection.md)

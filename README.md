@@ -92,7 +92,18 @@ flowchart TD
 - 工作流观察层：[31. Buddy、Git 状态与 Workflow Observability](./docs/31-buddy-git-and-workflow-observability.md)
 - Harness / 评测运行层：[32. Harness 与 Eval Runtime](./docs/32-harness-and-eval-runtime.md)
 
-### 路线四：回到源码验证
+### 路线四：记忆与上下文算法深挖
+
+适合已经知道主机制，但想继续研究 Claude Code 在长期会话里如何做记忆治理、上下文裁剪和文件视图控制的读者：
+
+- Session Memory 调度：[33. Session Memory 调度与并发控制](./docs/33-session-memory-scheduling-and-concurrency.md)
+- History Snip：[34. History Snip、Replay 与 Projected View](./docs/34-history-snip-and-replay-projection.md)
+- `CLAUDE.md` 装配算法：[35. CLAUDE.md 加载算法与指令装配](./docs/35-claude-md-loading-and-instruction-assembly.md)
+- Memory taxonomy：[36. Memory Taxonomy 与 Drift 防护](./docs/36-memory-taxonomy-and-drift-prevention.md)
+- Agent memory snapshot：[37. Agent Memory Snapshot 与 Sync Protocol](./docs/37-agent-memory-snapshot-and-sync-protocol.md)
+- 文件视图与上下文缓存：[38. ReadFileState、Context Cache 与 Partial View 机制](./docs/38-read-file-state-and-context-cache-mechanics.md)
+
+### 路线五：回到源码验证
 
 如果你已经有问题，想直接定位实现：
 
@@ -118,6 +129,8 @@ flowchart TD
 | Claude Code 如何被外部宿主接管 | [22. CLI Structured IO、Control Protocol 与 Transports](./docs/22-cli-structured-io-and-transports.md) | [28. Direct Connect、Server 与 Upstream Proxy](./docs/28-direct-connect-server-and-upstream-proxy.md) |
 | 为什么源码里的功能不一定可见 | [24. GrowthBook、Analytics 与 Feature Control](./docs/24-growthbook-analytics-and-feature-control.md) | [18. Settings、Policy 与托管配置](./docs/18-settings-policy-and-managed-config.md) |
 | Harness 在源码里到底是什么 | [32. Harness 与 Eval Runtime](./docs/32-harness-and-eval-runtime.md) | [22. CLI Structured IO、Control Protocol 与 Transports](./docs/22-cli-structured-io-and-transports.md) |
+| Session Memory 到底何时触发 | [33. Session Memory 调度与并发控制](./docs/33-session-memory-scheduling-and-concurrency.md) | [19. 上下文压缩与历史治理](./docs/19-context-compression-and-history-management.md) |
+| `CLAUDE.md` 为什么不是简单拼接 | [35. CLAUDE.md 加载算法与指令装配](./docs/35-claude-md-loading-and-instruction-assembly.md) | [38. ReadFileState、Context Cache 与 Partial View 机制](./docs/38-read-file-state-and-context-cache-mechanics.md) |
 
 ## 继续进入文档地图
 
