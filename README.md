@@ -118,3 +118,67 @@ flowchart TD
 首页只负责建立整体方向。完整的分卷结构、全部章节入口和按主题组织的阅读地图在这里：
 
 - [docs/README.md](./docs/README.md)
+
+## 完整分卷目录
+
+### 卷一：认识 Claude Code
+
+- [00. 快照与边界](./docs/00-snapshot-and-scope.md)
+- [01. 项目总览](./docs/01-project-overview.md)
+- [02. 目录导览与阅读顺序](./docs/02-repo-map-and-reading-order.md)
+
+### 卷二：Claude Code 如何运行
+
+- [03. 启动与主循环](./docs/03-startup-and-main-loop.md)
+- [04. 命令系统](./docs/04-command-system.md)
+- [05. 工具系统](./docs/05-tool-system.md)
+- [06. UI、状态与 REPL](./docs/06-ui-state-and-repl.md)
+- [07. QueryEngine 与上下文](./docs/07-query-engine-and-context.md)
+- [08. 权限与安全控制](./docs/08-permissions-and-safety.md)
+- [16. 会话持久化与恢复机制](./docs/16-session-persistence-and-recovery.md)
+- [17. 系统提示词与模型决策](./docs/17-system-prompt-and-model-resolution.md)
+- [18. Settings、Policy 与托管配置](./docs/18-settings-policy-and-managed-config.md)
+- [19. 上下文压缩与历史治理](./docs/19-context-compression-and-history-management.md)
+
+### 卷三：扩展、远程与协作
+
+- [09. 扩展体系：Plugins、Skills、MCP、LSP](./docs/09-extensions-plugins-skills-mcp-lsp.md)
+- [10. Bridge、Remote 与 IDE 集成](./docs/10-bridge-remote-and-ide.md)
+- [11. 子代理与任务系统](./docs/11-agents-and-tasks.md)
+- [20. Coordinator、Swarm 与 Teammate 协作](./docs/20-coordinator-swarm-and-teammate-collaboration.md)
+- [22. CLI Structured IO、Control Protocol 与 Transports](./docs/22-cli-structured-io-and-transports.md)
+- [23. API Client、鉴权与 Provider 路由](./docs/23-api-client-auth-and-provider-routing.md)
+- [24. GrowthBook、Analytics 与 Feature Control](./docs/24-growthbook-analytics-and-feature-control.md)
+- [25. Hooks 与 Runtime Extensibility](./docs/25-hooks-and-runtime-extensibility.md)
+- [26. Keybindings 与 Vim 输入状态机](./docs/26-keybindings-and-vim-input-state-machine.md)
+- [27. Output Styles 与 Response Shaping](./docs/27-output-styles-and-response-shaping.md)
+- [28. Direct Connect、Server 与 Upstream Proxy](./docs/28-direct-connect-server-and-upstream-proxy.md)
+- [30. Assistant、Voice 与 Runtime Modes](./docs/30-assistant-voice-and-runtime-modes.md)
+- [31. Buddy、Git 状态与 Workflow Observability](./docs/31-buddy-git-and-workflow-observability.md)
+- [32. Harness 与 Eval Runtime](./docs/32-harness-and-eval-runtime.md)
+
+### 卷四：记忆与上下文
+
+- [21. 记忆系统：CLAUDE.md、Session Memory 与 Agent Memory](./docs/21-memory-and-claude-md.md)
+- [29. Team Memory Sync 与 Shared Repo Memory](./docs/29-team-memory-sync-and-shared-repo-memory.md)
+- [33. Session Memory 调度与并发控制](./docs/33-session-memory-scheduling-and-concurrency.md)
+- [34. History Snip、Replay 与 Projected View](./docs/34-history-snip-and-replay-projection.md)
+- [35. CLAUDE.md 加载算法与指令装配](./docs/35-claude-md-loading-and-instruction-assembly.md)
+- [36. Memory Taxonomy 与 Drift 防护](./docs/36-memory-taxonomy-and-drift-prevention.md)
+- [37. Agent Memory Snapshot 与 Sync Protocol](./docs/37-agent-memory-snapshot-and-sync-protocol.md)
+- [38. ReadFileState、Context Cache 与 Partial View 机制](./docs/38-read-file-state-and-context-cache-mechanics.md)
+
+### 卷五：Anthropic Agent 设计研究
+
+- [15. Agent 设计理念研究](./docs/15-agent-philosophy-and-anthropic-design.md)
+- [39. Forking、子代理与上下文经济学](./docs/39-forking-subagents-and-context-economics.md)
+- [40. Agent 运行时生命周期：Background 与 Resume](./docs/40-agent-runtime-lifecycle-background-and-resume.md)
+- [41. Agent 隔离：Worktree、Remote 与 CWD Override](./docs/41-agent-isolation-worktree-remote-and-cwd-overrides.md)
+- [42. Agent Definition 加载与可用性](./docs/42-agent-definition-loading-and-availability.md)
+- [43. Agent 组织学与 Anthropic 的工作模型](./docs/43-agent-organization-theory-and-anthropic-work-model.md)
+
+### 卷六：操作、研究与索引
+
+- [12. CLI 操作手册](./docs/12-cli-operations.md)
+- [13. 源码研究操作手册](./docs/13-source-research-playbook.md)
+- [14. 术语表](./docs/14-glossary.md)
